@@ -1,0 +1,78 @@
+# .gitignore for Visual Studio and .NET projects
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish / deployment
+publish/
+*.Publish.xml
+publish_profiles/
+
+# ASP.NET
+wwwroot/node_modules/
+
+# EF Core user files / secrets
+appsettings.Development.json
+secrets.json
+secrets.*
+
+# Logs
+*.log
+
+# Test and coverage results
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+
+# VS generated files
+*.dbmdl
+*.dbproj.user
+*.pdb
+*.cache
+*.ilk
+*.meta
+*.obj
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Other
+*.pidb
+*.userprefs
+*.rsuser
+*.orig
+
+# Ignore runtime native folders produced by builds
+runtimes/
+
+# Ignore build output for self-contained/portable apps
+publish/**/wwwroot
+
+# Keep this file in repo; modify as needed for your environment
